@@ -69,7 +69,7 @@ export default function Home() {
         />
         <div className="max-w-3xl flex flex-col gap-6">
           <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-balance leading-[1.1]">
-            <span className="md:whitespace-nowrap">Финансовый бэк-офис:</span> данные, которым можно доверять
+            <span className="md:whitespace-nowrap">Финансовая диагностика:</span> данные, которым можно доверять
           </h1>
           <p className="text-xl text-muted-foreground max-w-2xl leading-relaxed">
             Наведу порядок в финансах: сверю данные, найду, где теряются деньги, построю отчётность, которой можно верить.
